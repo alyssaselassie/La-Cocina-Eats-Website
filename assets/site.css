@@ -20,3 +20,33 @@ html.anim [data-anim="headline"],html.anim [data-anim="rise"]{visibility:hidden}
   header.nav nav a:last-child{padding:10px 14px !important;white-space:nowrap}
 }
 @media (max-width: 370px){ header.nav nav a[href$="blog.html"]{display:none} }
+/* ---------- Exploded plate (Home) ---------- */
+.xp{background:#FFFFFF;padding:96px 5%;overflow:hidden}
+.xp-pin{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:40px 48px}
+.xp-intro{flex:1 1 280px;display:flex;flex-direction:column;gap:16px;align-self:center}
+.xp-intro h2{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(36px,4vw,54px);line-height:1.05;letter-spacing:-1px;color:#2B1B17}
+.xp-intro p{margin:0;font-size:19px;line-height:1.55;color:#5A4640}
+.xp-cta{align-self:flex-start;background:#2B1B17;color:#FFFFFF !important;text-decoration:none;font-weight:700;font-size:18px;padding:16px 28px;border-radius:999px}
+.xp-cta:hover{background:#C62828}
+.xp-wrap{--s:.62;flex:2 1 560px;min-width:0;height:calc(1180px * var(--s))}
+.xp-stage{position:relative;width:1000px;height:1180px;transform:scale(var(--s));transform-origin:top left}
+.xp-layer{position:absolute;left:0;width:520px;will-change:transform}
+.xp-layer svg{display:block;overflow:visible}
+.xp-guide{position:absolute;left:259px;top:40px;height:1060px;border-left:3px dashed #E6D3C8}
+.xp-label{position:absolute;left:548px;width:452px;display:flex;align-items:flex-start;gap:16px}
+.xp-line{flex:0 0 40px;margin-top:18px;border-top:3px dashed #C9AE9F;position:relative}
+.xp-line::before{content:"";position:absolute;left:-7px;top:-8px;width:13px;height:13px;border-radius:50%;background:#C62828}
+.xp-label h3,.xp-legend h3{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:34px;line-height:1.1;color:#2B1B17}
+.xp-label p{margin:6px 0 0;font-size:21px;line-height:1.45;color:#5A4640}
+.xp-legend{display:none}
+@media (max-width: 899px){
+  .xp{padding:72px 5%}
+  .xp-wrap{--s:.6;flex-basis:100%;display:flex;justify-content:center;height:calc(1180px * var(--s))}
+  .xp-stage{width:520px}
+  .xp-label{display:none}
+  .xp-legend{display:grid;gap:18px;margin:0;padding:0 0 0 22px;flex-basis:100%}
+  .xp-legend li::marker{color:#C62828;font-weight:700}
+  .xp-legend h3{font-size:22px}
+  .xp-legend p{margin:4px 0 0;font-size:16px;line-height:1.5;color:#5A4640}
+}
+.xp-wrap{overflow:hidden}
