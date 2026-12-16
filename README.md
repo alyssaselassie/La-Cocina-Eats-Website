@@ -1,7 +1,7 @@
 # La Cocina Eats website
 
 Website for La Cocina Eats, Chef Johana's Latin, family-owned catering company in Myrtle Beach, SC.
-Live at https://alyssaselassie.github.io/La-Cocina-Eats-Website/
+Live at https://lacocinaeatscatering.com/ (custom domain set in `CNAME`).
 
 Plain HTML and CSS, no build step. Fonts, GSAP and Lenis are self-hosted in `assets/` (licenses in `assets/licenses/`).
 
@@ -21,4 +21,4 @@ Plain HTML and CSS, no build step. Fonts, GSAP and Lenis are self-hosted in `ass
 - Add real photos in place of the labeled photo boxes, with a short description in each image's `alt` text.
 - Connect the quote form and email sign-up to a service such as Formspree, then send the form data where `assets/js/site.js` says TODO. Turn on that service's spam filter too; the forms already have a hidden honeypot field.
 - Optional analytics: paste a GoatCounter script where `<head>` says Analytics. It sets no cookies, so no cookie banner is needed.
-- In Settings → Pages, tick **Enforce HTTPS**. If you buy a custom domain, update `SITE` in the canonical, social and sitemap links.
+- In Settings → Pages, tick **Enforce HTTPS**. The canonical, social and sitemap links use https://lacocinaeatscatering.com/.
