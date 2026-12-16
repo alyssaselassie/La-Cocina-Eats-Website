@@ -16,7 +16,7 @@ html.anim [data-anim="headline"],html.anim [data-anim="rise"]{visibility:hidden}
   header.nav{padding:8px 4% !important;flex-wrap:nowrap !important;gap:10px !important}
   header.nav img{height:52px !important}
   header.nav nav{flex-wrap:nowrap !important;gap:12px !important;font-size:15px !important}
-  header.nav nav a[href="./"],header.nav nav a[href="index.html"],header.nav nav a[href="/"]{display:none}
+  header.nav nav a[href="./"],header.nav nav a[href="index.html"],header.nav nav a[href="/La-Cocina-Eats-Website/"]{display:none}
   header.nav nav a:last-child{padding:10px 14px !important;white-space:nowrap}
 }
 @media (max-width: 370px){ header.nav nav a[href$="blog.html"]{display:none} }
