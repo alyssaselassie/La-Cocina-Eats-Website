@@ -1,0 +1,22 @@
+/* Shared rules for every page */
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%}
+img{max-width:100%}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #F7931E;outline-offset:3px}
+.f [aria-invalid="true"]{border-color:#B71C1C !important;background:#FFF0F0 !important}
+/* Lenis smooth scroll */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+.lenis.lenis-stopped{overflow:hidden}
+/* Hidden only until the load animation starts (removed after 4s if scripts fail) */
+html.anim [data-anim="headline"],html.anim [data-anim="rise"]{visibility:hidden}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+/* Phones: logo + links + quote button on one row (logo already links home) */
+@media (max-width: 600px){
+  header.nav{padding:8px 4% !important;flex-wrap:nowrap !important;gap:10px !important}
+  header.nav img{height:52px !important}
+  header.nav nav{flex-wrap:nowrap !important;gap:12px !important;font-size:15px !important}
+  header.nav nav a[href="./"],header.nav nav a[href="index.html"],header.nav nav a[href="/La-Cocina-Eats-Website/"]{display:none}
+  header.nav nav a:last-child{padding:10px 14px !important;white-space:nowrap}
+}
+@media (max-width: 370px){ header.nav nav a[href$="blog.html"]{display:none} }

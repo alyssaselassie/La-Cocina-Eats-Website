@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alyssaselassie.github.io/La-Cocina-Eats-Website/sitemap.xml

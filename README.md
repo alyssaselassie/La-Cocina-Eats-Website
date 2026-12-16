@@ -1,13 +1,24 @@
 # La Cocina Eats website
 
 Website for La Cocina Eats, Chef Johana's Latin, family-owned catering company in Myrtle Beach, SC.
+Live at https://alyssaselassie.github.io/La-Cocina-Eats-Website/
 
-Pages: `index.html` (Home), `menu.html`, `gallery.html`, `blog.html`, `contact.html`. Plain HTML and CSS, no build step.
+Plain HTML and CSS, no build step. Fonts, GSAP and Lenis are self-hosted in `assets/` (licenses in `assets/licenses/`).
 
-## To do before launch
-- Replace bracketed placeholders like [PRICE], [PHONE NUMBER] and [EMAIL ADDRESS].
-- Add real photos in place of the labeled photo boxes.
-- Connect the quote form and email sign-up to a form or email service (they show a thank-you message but don't send anything yet).
+| Page | File |
+|---|---|
+| Home | `index.html` |
+| Menu & pricing | `menu.html` |
+| Gallery | `gallery.html` |
+| Blog | `blog.html`, `blog-pilon.html` |
+| Request a quote | `contact.html` |
+| Privacy policy | `privacy.html` |
+| Catering terms | `terms.html` |
+| Not found | `404.html` |
 
-## Publish with GitHub Pages
-Settings → Pages → Deploy from a branch → `main` / root.
+## Still to do before sharing widely
+- Replace the bracketed placeholders, like [PRICE], [PHONE NUMBER], [EMAIL ADDRESS] and [DATE], including in `privacy.html` and `terms.html`. These two pages are starting templates, not legal advice.
+- Add real photos in place of the labeled photo boxes, with a short description in each image's `alt` text.
+- Connect the quote form and email sign-up to a service such as Formspree, then send the form data where `assets/js/site.js` says TODO. Turn on that service's spam filter too; the forms already have a hidden honeypot field.
+- Optional analytics: paste a GoatCounter script where `<head>` says Analytics. It sets no cookies, so no cookie banner is needed.
+- In Settings → Pages, tick **Enforce HTTPS**. If you buy a custom domain, update `SITE` in the canonical, social and sitemap links.
