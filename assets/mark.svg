@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="La Cocina Eats pilón mark">
+  <circle cx="100" cy="88" r="72" fill="#F6C35B"/>
+  <path d="M68 86 C 58 62 60 40 74 22 C 80 44 80 64 68 86 Z" fill="#2F5D3A"/>
+  <path d="M74 88 C 86 70 102 62 120 62 C 110 78 94 88 74 88 Z" fill="#2F5D3A"/>
+  <path d="M70 86 C 66 66 68 46 74 28" stroke="#F6C35B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M122 96 L 160 34" stroke="#B8262A" stroke-width="17" stroke-linecap="round"/>
+  <path d="M34 92 H 166 C 166 132 140 154 114 160 L 120 178 H 80 L 86 160 C 60 154 34 132 34 92 Z" fill="#E8851A"/>
+  <ellipse cx="100" cy="92" rx="66" ry="9" fill="#9E4F0C"/>
+  <path d="M48 108 C 54 128 70 142 88 148" stroke="#F6A54A" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="70" y="176" width="60" height="12" rx="6" fill="#B8262A"/>
+</svg>
