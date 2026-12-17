@@ -1,11 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="La Cocina Eats pilón mark">
-  <circle cx="100" cy="88" r="72" fill="#F6C35B"/>
-  <path d="M68 86 C 58 62 60 40 74 22 C 80 44 80 64 68 86 Z" fill="#2F5D3A"/>
-  <path d="M74 88 C 86 70 102 62 120 62 C 110 78 94 88 74 88 Z" fill="#2F5D3A"/>
-  <path d="M70 86 C 66 66 68 46 74 28" stroke="#F6C35B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-  <path d="M122 96 L 160 34" stroke="#B8262A" stroke-width="17" stroke-linecap="round"/>
-  <path d="M34 92 H 166 C 166 132 140 154 114 160 L 120 178 H 80 L 86 160 C 60 154 34 132 34 92 Z" fill="#E8851A"/>
-  <ellipse cx="100" cy="92" rx="66" ry="9" fill="#9E4F0C"/>
-  <path d="M48 108 C 54 128 70 142 88 148" stroke="#F6A54A" stroke-width="5" fill="none" stroke-linecap="round"/>
-  <rect x="70" y="176" width="60" height="12" rx="6" fill="#B8262A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="La Cocina Eats mark">
+  <circle cx="94" cy="116" r="60" fill="#F6C35B"/>
+  <circle cx="94" cy="116" r="60" fill="none" stroke="#E8851A" stroke-width="13"/>
+  <g fill="#E8851A">
+    <circle cx="74" cy="44" r="17"/><circle cx="94" cy="34" r="20"/><circle cx="114" cy="44" r="17"/>
+    <rect x="72" y="44" width="44" height="24" rx="3"/>
+  </g>
+  <rect x="72" y="60" width="44" height="4" fill="#FFFFFF" opacity=".7"/>
+  <g fill="#2E2A28">
+    <rect x="68" y="82" width="5" height="26" rx="2.5"/><rect x="76" y="82" width="5" height="26" rx="2.5"/><rect x="84" y="82" width="5" height="26" rx="2.5"/>
+    <path d="M66 102 H 91 V 108 C 91 116 86 120 82 121 V 150 a 3.5 3.5 0 0 1 -7 0 V 121 C 71 120 66 116 66 108 Z"/>
+    <ellipse cx="108" cy="98" rx="11" ry="16"/>
+    <path d="M104.5 110 H 111.5 V 150 a 3.5 3.5 0 0 1 -7 0 Z"/>
+  </g>
+  <path d="M150 70 C 166 78 172 100 172 124 C 172 146 166 164 158 172 C 156 150 150 126 142 104 C 138 92 140 78 150 70 Z" fill="#B8262A"/>
+  <path d="M152 78 C 160 90 162 104 162 118" stroke="#E05A4F" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M150 72 C 148 62 150 54 158 48" stroke="#2F5D3A" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M142 74 C 146 66 156 64 162 70 C 156 76 148 78 142 74 Z" fill="#2F5D3A"/>
 </svg>
