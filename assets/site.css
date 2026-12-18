@@ -20,7 +20,7 @@ p{margin:0}
 /* header */
 .site-head{background:#fff;border-bottom:1px solid var(--line)}
 .site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:10px;padding-bottom:10px}
-.logo img{height:64px;width:auto}
+.logo img{height:56px;width:auto}
 .site-nav{display:flex;align-items:center;gap:28px;font-weight:500;font-size:16px}
 .site-nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
 .site-nav a:hover{color:var(--red)}
@@ -171,7 +171,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 .site-foot{background:var(--ink);color:#E6DAD4;padding:56px 0 32px;font-size:16px}
 .site-foot .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px}
 .site-foot .badge{display:inline-block}
-.site-foot .badge img{height:88px;width:auto}
+.site-foot .badge img{height:120px;width:auto}
 .site-foot a{color:#E6DAD4}
 .site-foot .cols{display:flex;flex-wrap:wrap;gap:24px 56px}
 .site-foot .cols div{display:flex;flex-direction:column;gap:6px}
@@ -199,7 +199,8 @@ html.anim [data-anim="headline"]{visibility:hidden}
 @media (max-width:600px){
   body{font-size:17px}
   .site-head .wrap{padding-top:6px;padding-bottom:6px;gap:10px}
-  .logo img{height:48px}
+  .logo{flex:0 0 auto}
+  .logo img{height:46px;width:46px}
   .site-nav{gap:14px;font-size:15px}
   .site-nav .home{display:none}
   .site-nav .btn{padding:8px 12px;min-height:40px;font-size:15px;white-space:nowrap}
@@ -262,3 +263,7 @@ html.anim [data-anim="headline"]{visibility:hidden}
 .gallery figure:nth-child(4n) .photo{background:#FBE3A0}
 .events .event h3{color:inherit}
 .c-orange .btn.ghost,.c-gold .btn.ghost{background:transparent}.c-orange .btn.ghost:hover,.c-gold .btn.ghost:hover{background:#2E2A28;color:#FFFFFF !important}
+.c-red .steps p{color:#FFF6EE}
+.c-red .steps li:nth-child(1)::before{background:#F6C35B;border-color:#F6C35B;color:#2E2A28}
+.c-red .steps li:nth-child(2)::before{background:#FFFFFF;border-color:#FFFFFF;color:#B8262A}
+.c-red .steps li:nth-child(3)::before{background:#2F5D3A;border-color:#FFFFFF;color:#FFFFFF}
